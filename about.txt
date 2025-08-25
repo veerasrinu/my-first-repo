@@ -1,0 +1,3 @@
+Nmae: y.veera srinu
+Course: Bsc.Data science
+one thing i learned about: we can get large amount of data or source code in github
